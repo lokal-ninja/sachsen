@@ -1,6 +1,6 @@
 ---
 title: Rodewisch
 url: /rodewisch/
-latitude: 50.54
-longitude: 12.395
+latitude: 50.53
+longitude: 12.405
 ---

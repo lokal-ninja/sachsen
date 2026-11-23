@@ -1,6 +1,6 @@
 ---
 title: Johanngeorgenstadt
 url: /johanngeorgenstadt/
-latitude: 50.44
-longitude: 12.7
+latitude: 50.441
+longitude: 12.694
 ---

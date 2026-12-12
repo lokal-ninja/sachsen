@@ -7,6 +7,5 @@ city: Glauchau
 street: Theaterstraße
 housenumber: "43"
 phone: +49 3763 2468
-opening_hours: Mo, Th 10:00-12:00,15:00-17:00; Tu 10:00-12:00, 15:00-18:00; We 10:00-12:00;
-    PH off
+opening_hours: Tu 10:00-12:00,15:00-18:00; Th 10:00-12:00,15:00-17:00; PH off
 website: ""

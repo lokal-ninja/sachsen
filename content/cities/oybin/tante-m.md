@@ -1,5 +1,5 @@
 ---
-title: "Tante M"
+title: "Tante-M"
 url: /oybin/tante-m/
 shop: Supermarkt
 ---
